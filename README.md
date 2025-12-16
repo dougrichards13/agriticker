@@ -1,6 +1,6 @@
 # 🌾 AgriTicker - CFAi Agricultural News Display
 
-Professional scrolling news ticker for agricultural and financial intelligence, designed for the Cooperative Finance Association Innovation team.
+Professional scrolling news ticker for agricultural and financial intelligence, designed by the Cooperative Finance Association AI team (CFAi).
 
 ## 📺 Features
 
@@ -10,6 +10,8 @@ Professional scrolling news ticker for agricultural and financial intelligence, 
 - **CFAi Custom News** - Easy-to-edit custom headlines
 - **Colorful Display** - Each headline in vibrant, changing colors
 - **Auto-Updates** - Refreshes every 5 minutes with latest data
+
+Obviuosly, you can use any API you want here. I originally built this to monitor global cyberthreats but decided I didn't like the headlines. 
 
 ## 🔧 Hardware Requirements
 
@@ -50,6 +52,8 @@ cd ~/agri-ticker
 ```
 
 ## 📝 Adding CFAi Custom Headlines
+
+To change this just edit in Python the def 'get_cfai_news...' 
 
 1. **Stop the ticker:**
    ```bash
