@@ -1,0 +1,76 @@
+====================================
+  AgriTicker Display Rollback Guide
+====================================
+
+CURRENT VERSION: Dual-Line Display
+BACKUP AVAILABLE: Single-Line Display
+
+====================================
+
+TO ROLLBACK TO SINGLE-LINE:
+----------------------------
+
+1. STOP THE TICKER:
+   $ killall python3
+
+2. RESTORE BACKUP:
+   $ cp /home/drichpi5/agri-ticker/agri_ticker_BACKUP_single_line.py /home/drichpi5/agri-ticker/agri_ticker.py
+
+3. RESTART:
+   $ cd /home/drichpi5/agri-ticker && python3 agri_ticker.py &
+
+====================================
+
+DUAL-LINE DISPLAY FEATURES:
+---------------------------
+TOP LINE:
+- Shows category of current content
+- Displays current time
+- Dimmed color (50% brightness)
+- Static position
+
+Examples:
+  "AG NEWS 09:07AM"
+  "WEATHER 09:07AM"
+  "COMMODITIES 09:08AM"
+
+BOTTOM LINE:
+- Scrolling content (same as before)
+- Full brightness
+- Smooth scrolling
+
+====================================
+
+CATEGORIES SHOWN:
+-----------------
+- CFAi UPDATE (timestamp dividers)
+- CFAi NEWS (your custom headlines)
+- AG NEWS (real agricultural news)
+- WEATHER (real weather data)
+- COMMODITIES (prices)
+- INPUTS (fertilizer, seed, fuel)
+- AGTECH (technology news)
+- FINANCE (financial updates)
+- SUSTAINABILITY (environmental)
+- MARKETS (market conditions)
+
+====================================
+
+BENEFITS OF DUAL-LINE:
+----------------------
+✓ Instant context - know what you're reading
+✓ Live timestamp shows display is active
+✓ Professional look
+✓ Easier to scan and follow
+✓ No loss of content space
+
+====================================
+
+TO KEEP DUAL-LINE:
+------------------
+No action needed! It's already running.
+
+To make changes, edit:
+/home/drichpi5/agri-ticker/agri_ticker.py
+
+====================================

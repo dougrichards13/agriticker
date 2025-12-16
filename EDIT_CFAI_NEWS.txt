@@ -1,0 +1,54 @@
+====================================
+  CFAi AgriTicker - Quick Edit Guide
+====================================
+
+TO ADD/EDIT CFAI HEADLINES:
+---------------------------
+
+1. STOP THE TICKER:
+   $ killall python3
+
+2. EDIT THE NEWS:
+   $ nano /home/drichpi5/agri-ticker/agri_ticker.py
+   
+   - Search for: "CFAi Custom News - EASY TO EDIT"
+   - Find the section around line 85
+   - Add your headlines inside the custom_headlines list
+   
+   Example:
+   custom_headlines = [
+       "CFAi: New loan program launching next quarter",
+       "CFAi: Team meeting scheduled for Friday 2PM",
+       "CFAi: Q4 results exceed expectations",
+   ]
+
+3. SAVE AND EXIT:
+   Ctrl+O (save), Enter, Ctrl+X (exit)
+
+4. RESTART THE TICKER:
+   $ cd /home/drichpi5/agri-ticker && python3 agri_ticker.py &
+
+====================================
+
+CURRENT DISPLAY ORDER:
+----------------------
+1. CFAi Timestamp (auto-generated with date/time)
+2. CFAi Custom News (your headlines)
+3. Real Agricultural News (from NewsAPI)
+4. Weather (real data from farming regions)
+5. Commodity Prices (USDA-based)
+6. Input Prices (fertilizer, seed, fuel)
+7. Mixed Content (AgTech, Finance, Sustainability, Markets)
+
+Each block shows in a different color!
+
+====================================
+
+TIPS:
+-----
+- Keep headlines under 80 characters
+- Use "CFAi:" prefix to identify your news
+- Headlines update every 5 minutes automatically
+- Timestamp updates on each refresh to show live status
+
+====================================
