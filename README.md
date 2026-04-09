@@ -2,7 +2,7 @@
 
 Professional scrolling news ticker for agricultural and financial intelligence, designed by Smart Factory. This is a free-to-use/modify project built for fun. The feeds I choose are all agriculture and finance since I use it at my clients office but, the feeds are super easy to change to anything you want to display. Note that this is for the Galactic Unicorn. I have a seperate project for the Cosmic Unicorn. Sure, I could have just changed the code to account for the display but I wanted the Cosmic display to be more graphical. 
 
-## 📺 Features
+## Features
 
 - **Real Agricultural News** - Live headlines from NewsAPI
 - **Real Weather Data** - Current conditions from major farming regions (Iowa, Kansas)
@@ -13,7 +13,7 @@ Professional scrolling news ticker for agricultural and financial intelligence, 
 
 Obviuosly, you can use any API you want here. I originally built this to monitor global cyberthreats but decided I didn't like the headlines. 
 
-## 🔧 Hardware Requirements
+## Hardware Requirements
 
 - Raspberry Pi (any model with USB)
 - Pimoroni Galactic Unicorn LED matrix display (53×11 pixels)
