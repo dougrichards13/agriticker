@@ -1,6 +1,6 @@
-# 🌾 AgriTicker - CFAi Agricultural News Display
+# Galactic Unicorn Scroller
 
-Professional scrolling news ticker for agricultural and financial intelligence, designed by the Cooperative Finance Association AI team (CFAi).
+Professional scrolling news ticker for agricultural and financial intelligence, designed by Smart Factory. This is a free-to-use/modify project built for fun. The feeds I choose are all agriculture and finance since I use it at my clients office but, the feeds are super easy to change to anything you want to display. Note that this is for the Galactic Unicorn. I have a seperate project for the Cosmic Unicorn. Sure, I could have just changed the code to account for the display but I wanted the Cosmic display to be more graphical. 
 
 ## 📺 Features
 
@@ -20,7 +20,7 @@ Obviuosly, you can use any API you want here. I originally built this to monitor
 - USB-C cable (for power and data to display)
 - Internet connection
 
-## 📦 Quick Installation
+## Quick Installation
 
 ### On a Fresh Raspberry Pi:
 
@@ -35,7 +35,7 @@ Obviuosly, you can use any API you want here. I originally built this to monitor
 
 3. **Done!** The ticker starts automatically and will auto-start on boot.
 
-## 🚀 Manual Installation (if needed)
+## Manual Installation (if needed)
 
 ```bash
 # Install dependencies
@@ -51,7 +51,7 @@ cd ~/agri-ticker
 ./install.sh
 ```
 
-## 📝 Adding CFAi Custom Headlines
+## Adding Custom Headlines
 
 To change this just edit in Python the def 'get_cfai_news...' 
 
@@ -100,7 +100,7 @@ sudo systemctl status agri-ticker
 sudo journalctl -u agri-ticker -f
 ```
 
-## 🔑 API Configuration
+## API Configuration
 
 The NewsAPI key is embedded in `agri_ticker.py` (line ~30):
 ```python
@@ -126,7 +126,7 @@ The ticker shows:
 
 Each category shows in a different vibrant color!
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 agri-ticker/
@@ -138,7 +138,7 @@ agri-ticker/
 └── agri_ticker_BACKUP_*.py    # Backup versions
 ```
 
-## 🔄 Deploying to Another Pi
+## Deploying to Another Pi
 
 1. **Copy the entire folder:**
    ```bash
@@ -153,7 +153,7 @@ agri-ticker/
 
 3. **Done!** Everything installs automatically.
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 ### Display not showing anything
 ```bash
@@ -189,15 +189,8 @@ cd ~/agri-ticker
 python3 agri_ticker.py
 ```
 
-## 📞 Support
 
-For issues:
-1. Check service logs
-2. Verify display is connected (USB-C)
-3. Ensure internet is working
-4. Review API key is valid
-
-## 🎨 Customization
+## Customization
 
 ### Change colors
 Edit `COLORS` array in `agri_ticker.py` (line ~32)
@@ -208,7 +201,7 @@ Edit refresh interval in `update()` method (currently 300 seconds = 5 minutes)
 ### Add more news sources
 Add methods like `get_real_ag_news()` and include in `build_ticker_feed()`
 
-## 📜 License
+## License
 
 For internal CFAi use. Respects all API provider terms of service:
 - NewsAPI.org
