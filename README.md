@@ -81,7 +81,7 @@ To change this just edit in Python the def 'get_cfai_news...'
    sudo systemctl restart agri-ticker
    ```
 
-## 🎛️ Service Management
+## Service Management
 
 ```bash
 # Start
@@ -113,7 +113,7 @@ To get your own key (free):
 3. Replace the key in `agri_ticker.py`
 4. Restart the service
 
-## 📊 What's Displayed
+## What's Displayed
 
 The ticker shows:
 1. **CFAi Timestamp** - Current date/time update marker
